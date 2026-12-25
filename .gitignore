@@ -1,0 +1,27 @@
+# Private examination datasets
+/data/raw/
+/data/processed/
+
+# Python environment and cache
+.venv/
+venv/
+env/
+__pycache__/
+*.py[cod]
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+
+# macOS
+.DS_Store
+
+# Temporary files
+*.log
+
+# Editor settings
+.vscode/
